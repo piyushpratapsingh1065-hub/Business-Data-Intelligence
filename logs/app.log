@@ -241,3 +241,10 @@ FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Document
 2026-12-26 23:26:58,205 - INFO - valid business exported succesfully
 2026-12-26 23:26:58,206 - INFO - invalid business exported succesfully
 2026-12-26 23:26:58,206 - INFO - Business data processing completed
+2026-12-28 10:13:18,337 - INFO - Business data processing started
+2026-12-28 10:13:18,338 - INFO - CSV file succesfully opened
+2026-12-28 10:13:18,339 - WARNING - Duplicate business found
+2026-12-28 10:13:18,341 - WARNING - Business validation Failed
+2026-12-28 10:13:18,343 - INFO - valid business exported succesfully
+2026-12-28 10:13:18,344 - INFO - invalid business exported succesfully
+2026-12-28 10:13:18,345 - INFO - Business data processing completed
