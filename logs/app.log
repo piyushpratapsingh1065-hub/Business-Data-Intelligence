@@ -1,0 +1,243 @@
+2026-12-22 05:56:48,151 - INFO - Business data processing started
+2026-12-22 05:56:48,151 - INFO - CSV file succesfully opened
+2026-12-22 05:57:51,690 - INFO - Business data processing started
+2026-12-22 05:57:51,691 - INFO - CSV file succesfully opened
+2026-12-22 06:02:38,693 - INFO - Business data processing started
+2026-12-22 06:02:38,693 - INFO - CSV file succesfully opened
+2026-12-22 06:02:38,695 - WARNING - Duplicate business found
+2026-12-22 06:32:32,978 - INFO - Business data processing started
+2026-12-22 06:32:32,979 - INFO - CSV file succesfully opened
+2026-12-22 06:32:32,980 - WARNING - Duplicate business found
+2026-12-22 06:32:32,981 - WARNING - Business validation Failed
+2026-12-22 06:32:32,983 - INFO - valid business exported succesfully
+2026-12-22 06:32:32,984 - INFO - invalid business exported succesfully
+2026-12-22 06:32:32,985 - INFO - Business data processing completed
+2026-12-25 00:04:17,058 - INFO - Business data processing started
+2026-12-25 00:04:17,059 - INFO - CSV file succesfully opened
+2026-12-25 00:04:17,060 - WARNING - Duplicate business found
+2026-12-25 00:04:17,061 - WARNING - Business validation Failed
+2026-12-25 00:04:17,063 - INFO - valid business exported succesfully
+2026-12-25 00:04:17,064 - INFO - invalid business exported succesfully
+2026-12-25 00:04:17,064 - INFO - Business data processing completed
+2026-12-25 00:17:21,429 - INFO - Business data processing started
+2026-12-25 00:17:21,430 - INFO - CSV file succesfully opened
+2026-12-25 00:17:21,431 - WARNING - Duplicate business found
+2026-12-25 00:17:21,432 - WARNING - Business validation Failed
+2026-12-25 00:17:21,434 - INFO - valid business exported succesfully
+2026-12-25 00:17:21,435 - INFO - invalid business exported succesfully
+2026-12-25 00:17:21,435 - INFO - Business data processing completed
+2026-12-25 00:17:21,435 - ERROR - Input CSV file not found
+NoneType: None
+2026-12-25 00:17:22,838 - INFO - Business data processing started
+2026-12-25 00:17:22,838 - INFO - CSV file succesfully opened
+2026-12-25 00:17:22,839 - WARNING - Duplicate business found
+2026-12-25 00:17:22,840 - WARNING - Business validation Failed
+2026-12-25 00:17:22,842 - INFO - valid business exported succesfully
+2026-12-25 00:17:22,843 - INFO - invalid business exported succesfully
+2026-12-25 00:17:22,843 - INFO - Business data processing completed
+2026-12-25 00:17:22,843 - ERROR - Input CSV file not found
+NoneType: None
+2026-12-25 00:17:23,079 - INFO - Business data processing started
+2026-12-25 00:17:23,080 - INFO - CSV file succesfully opened
+2026-12-25 00:17:23,082 - WARNING - Duplicate business found
+2026-12-25 00:17:23,084 - WARNING - Business validation Failed
+2026-12-25 00:17:23,087 - INFO - valid business exported succesfully
+2026-12-25 00:17:23,088 - INFO - invalid business exported succesfully
+2026-12-25 00:17:23,088 - INFO - Business data processing completed
+2026-12-25 00:17:23,089 - ERROR - Input CSV file not found
+NoneType: None
+2026-12-25 00:17:23,325 - INFO - Business data processing started
+2026-12-25 00:17:23,326 - INFO - CSV file succesfully opened
+2026-12-25 00:17:23,328 - WARNING - Duplicate business found
+2026-12-25 00:17:23,356 - WARNING - Business validation Failed
+2026-12-25 00:17:23,363 - INFO - valid business exported succesfully
+2026-12-25 00:17:23,364 - INFO - invalid business exported succesfully
+2026-12-25 00:17:23,364 - INFO - Business data processing completed
+2026-12-25 00:17:23,364 - ERROR - Input CSV file not found
+NoneType: None
+2026-12-25 00:17:31,303 - INFO - Business data processing started
+2026-12-25 00:17:31,304 - INFO - CSV file succesfully opened
+2026-12-25 00:17:31,305 - WARNING - Duplicate business found
+2026-12-25 00:17:31,306 - WARNING - Business validation Failed
+2026-12-25 00:17:31,307 - INFO - valid business exported succesfully
+2026-12-25 00:17:31,308 - INFO - invalid business exported succesfully
+2026-12-25 00:17:31,308 - INFO - Business data processing completed
+2026-12-25 00:17:31,308 - ERROR - Input CSV file not found
+NoneType: None
+2026-12-25 00:20:33,453 - INFO - Business data processing started
+2026-12-25 00:20:33,460 - INFO - CSV file succesfully opened
+2026-12-25 00:20:33,461 - WARNING - Duplicate business found
+2026-12-25 00:20:33,461 - WARNING - Business validation Failed
+2026-12-25 00:20:33,462 - INFO - valid business exported succesfully
+2026-12-25 00:20:33,463 - INFO - invalid business exported succesfully
+2026-12-25 00:20:33,463 - INFO - Business data processing completed
+2026-12-25 00:29:50,527 - INFO - Business data processing started
+2026-12-25 00:29:50,528 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 9, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong.csv'
+2026-12-25 00:30:52,522 - INFO - Business data processing started
+2026-12-25 00:30:52,523 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 9, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 00:31:34,676 - INFO - Business data processing started
+2026-12-25 00:31:34,676 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 9, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 00:35:52,552 - INFO - Business data processing started
+2026-12-25 00:36:55,498 - INFO - Business data processing started
+2026-12-25 00:36:55,498 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 9, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 00:42:42,516 - INFO - Business data processing started
+2026-12-25 00:42:42,517 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 15, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 00:43:20,347 - INFO - Business data processing started
+2026-12-25 00:43:20,347 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 15, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 00:44:32,449 - INFO - Business data processing started
+2026-12-25 00:44:32,450 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 15, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 00:44:57,328 - INFO - Business data processing started
+2026-12-25 00:45:42,249 - INFO - Business data processing started
+2026-12-25 00:45:42,249 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 15, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 00:46:42,919 - INFO - Business data processing started
+2026-12-25 00:46:42,919 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 14, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 00:47:00,406 - INFO - Business data processing started
+2026-12-25 00:47:00,407 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 14, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 00:48:05,188 - INFO - Business data processing started
+2026-12-25 00:48:05,188 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 14, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 00:50:45,274 - INFO - Business data processing started
+2026-12-25 00:50:45,275 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 14, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 00:51:09,629 - INFO - Business data processing started
+2026-12-25 00:51:09,630 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 14, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 00:51:49,537 - INFO - Business data processing started
+2026-12-25 00:51:49,538 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 14, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 00:59:58,845 - INFO - Business data processing started
+2026-12-25 00:59:58,845 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 9, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 01:05:40,843 - INFO - Business data processing started
+2026-12-25 01:05:40,844 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 9, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 01:07:15,148 - INFO - Business data processing started
+2026-12-25 01:07:15,148 - ERROR - Input CSV file not found
+Traceback (most recent call last):
+  File "c:\Users\HP\Documents\Python-Portfolio\Bussiness-Data-Intelligence\src\main.py", line 9, in <module>
+    with open(file_path,'r',newline='',encoding='utf-8') as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'c:\\Users\\HP\\Documents\\Python-Portfolio\\Bussiness-Data-Intelligence\\data\\wrong_file.csv'
+2026-12-25 01:13:33,098 - INFO - Business data processing started
+2026-12-25 01:13:33,098 - INFO - CSV file succesfully opened
+2026-12-25 01:13:33,099 - WARNING - Duplicate business found
+2026-12-25 01:13:33,100 - WARNING - Business validation Failed
+2026-12-25 01:13:33,102 - INFO - valid business exported succesfully
+2026-12-25 01:13:33,103 - INFO - invalid business exported succesfully
+2026-12-25 01:13:33,103 - INFO - Business data processing completed
+2026-12-25 01:43:52,448 - INFO - Business data processing started
+2026-12-25 01:43:52,448 - INFO - CSV file succesfully opened
+2026-12-25 01:43:52,449 - WARNING - Duplicate business found
+2026-12-25 01:43:52,450 - WARNING - Business validation Failed
+2026-12-25 01:43:52,452 - INFO - valid business exported succesfully
+2026-12-25 01:43:52,452 - INFO - invalid business exported succesfully
+2026-12-25 01:43:52,453 - INFO - Business data processing completed
+2026-12-25 01:44:58,031 - INFO - Business data processing started
+2026-12-25 01:44:58,031 - INFO - CSV file succesfully opened
+2026-12-25 01:44:58,033 - WARNING - Duplicate business found
+2026-12-25 01:44:58,034 - WARNING - Business validation Failed
+2026-12-25 01:44:58,035 - INFO - valid business exported succesfully
+2026-12-25 01:44:58,037 - INFO - invalid business exported succesfully
+2026-12-25 01:44:58,037 - INFO - Business data processing completed
+2026-12-26 10:14:36,977 - INFO - Business data processing started
+2026-12-26 10:14:36,997 - INFO - CSV file succesfully opened
+2026-12-26 10:14:36,998 - WARNING - Duplicate business found
+2026-12-26 10:14:36,999 - WARNING - Business validation Failed
+2026-12-26 10:14:37,001 - INFO - valid business exported succesfully
+2026-12-26 10:14:37,002 - INFO - invalid business exported succesfully
+2026-12-26 10:14:37,003 - INFO - Business data processing completed
+2026-12-26 22:40:55,478 - INFO - Business data processing started
+2026-12-26 22:40:55,479 - INFO - CSV file succesfully opened
+2026-12-26 22:40:55,481 - WARNING - Duplicate business found
+2026-12-26 22:40:55,482 - WARNING - Business validation Failed
+2026-12-26 22:40:55,484 - INFO - valid business exported succesfully
+2026-12-26 22:40:55,485 - INFO - invalid business exported succesfully
+2026-12-26 22:40:55,485 - INFO - Business data processing completed
+2026-12-26 22:50:00,553 - INFO - Business data processing started
+2026-12-26 22:50:00,554 - INFO - CSV file succesfully opened
+2026-12-26 22:50:00,555 - WARNING - Duplicate business found
+2026-12-26 22:50:00,556 - WARNING - Business validation Failed
+2026-12-26 22:50:00,557 - INFO - valid business exported succesfully
+2026-12-26 22:50:00,559 - INFO - invalid business exported succesfully
+2026-12-26 22:50:00,559 - INFO - Business data processing completed
+2026-12-26 23:26:58,201 - INFO - Business data processing started
+2026-12-26 23:26:58,201 - INFO - CSV file succesfully opened
+2026-12-26 23:26:58,202 - WARNING - Duplicate business found
+2026-12-26 23:26:58,203 - WARNING - Business validation Failed
+2026-12-26 23:26:58,205 - INFO - valid business exported succesfully
+2026-12-26 23:26:58,206 - INFO - invalid business exported succesfully
+2026-12-26 23:26:58,206 - INFO - Business data processing completed
